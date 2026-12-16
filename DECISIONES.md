@@ -641,7 +641,7 @@ ningún dato, como exige E26.
 
 ### E32 · 13-11-2026 · Publicación del repositorio (Thesis-Training)
 
-**Qué.** La carpeta se publica en `github.com/LuciferEvil01/Thesis-Training` con el flujo final: datos,
+**Qué.** La carpeta se publica en `github.com/JoseAgustindelToro/Thesis-Training` con el flujo final: datos,
 notebooks, scripts, figuras y esta bitácora. Las figuras pasan a la carpeta `figuras/`, y la
 preparación del entorno y de los datos queda en `preparar.sh`. No se publican los borradores, las
 notas de trabajo ni la configuración del asistente de programación. El repositorio publicado empieza

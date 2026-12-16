@@ -6,7 +6,7 @@ Código del **entrenamiento y la evaluación del modelo de predicción** del tra
 Capítulo 2. Aquí se construye el conjunto de datos a partir de OULAD (Kuzilek et al., 2017), se
 entrenan y validan los modelos, se fija el modelo final y se hacen las comprobaciones que respaldan
 las cifras de la tesis. El sistema que aplica el modelo en Moodle está en
-[Thesis-Software](https://github.com/LuciferEvil01/Thesis-Software).
+[Thesis-Software](https://github.com/JoseAgustindelToro/Thesis-Software).
 
 La historia de todas las decisiones, con su porqué y su resultado, está en `DECISIONES.md`.
 
@@ -63,7 +63,7 @@ Ninguna cambia el modelo; todas usan solo los periodos de entrenamiento, salvo l
 
 Los datos de EVEA son un segundo conjunto de prueba: **no se reentrena**. El protocolo está fijado
 antes de recibirlos (E26, con la etiqueta precisada en E31) y la herramienta está en
-[Thesis-Software](https://github.com/LuciferEvil01/Thesis-Software)
+[Thesis-Software](https://github.com/JoseAgustindelToro/Thesis-Software)
 (`python -m alerta validar-evea`, E27).
 
 ## Qué hay aquí
